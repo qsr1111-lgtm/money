@@ -1,0 +1,125 @@
+{
+  "project_name": "MoneyMind AI",
+  "theme": "dark",
+  "archetype": "Premium Dark Fintech (Archetype 5/7 Hybrid)",
+  "language": "ru",
+  "design_philosophy": "Premium, clean, and intelligent. The app serves as a 'personal financial command center' blending sleek fintech rigor (Revolut) with whimsical, user-friendly ease (Copilot Money). High contrast, intuitive charts, large typography for amounts, and minimal cognitive load.",
+  "colors": {
+    "background": {
+      "main": "#080A0F",
+      "surface": "#111827",
+      "surface_elevated": "#1F2937",
+      "glass": "rgba(17, 24, 39, 0.7)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#9CA3AF",
+      "tertiary": "#6B7280"
+    },
+    "accent": {
+      "primary": "#00FFA3",
+      "primary_glow": "rgba(0, 255, 163, 0.3)",
+      "secondary": "#00E5FF",
+      "secondary_glow": "rgba(0, 229, 255, 0.3)"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "chart": {
+      "colors": [
+        "#00FFA3",
+        "#00E5FF",
+        "#8B5CF6",
+        "#F43F5E",
+        "#FBBF24"
+      ]
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "'Outfit', 'Inter', sans-serif",
+      "body": "'Inter', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "hero_amount": "text-5xl font-bold tracking-tight",
+      "h1": "text-3xl font-semibold tracking-tight",
+      "h2": "text-2xl font-semibold",
+      "h3": "text-xl font-medium",
+      "body": "text-base font-normal",
+      "small": "text-sm font-medium",
+      "caption": "text-xs font-medium uppercase tracking-wider"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-md mx-auto h-screen sm:h-[90vh] sm:mt-[5vh] sm:rounded-[40px] sm:shadow-2xl sm:border sm:border-gray-800 sm:overflow-hidden relative bg-[#080A0F] text-white flex flex-col",
+    "padding": "p-5",
+    "gap": "gap-4",
+    "card_radius": "rounded-[24px]",
+    "button_radius": "rounded-2xl"
+  },
+  "components": {
+    "card": {
+      "base": "bg-[#111827] rounded-[24px] p-5 border border-white/5",
+      "gradient_variant": "bg-gradient-to-br from-[#111827] to-[#1a253a] rounded-[24px] p-5 border border-white/10 shadow-[0_8px_32px_rgba(0,255,163,0.05)]"
+    },
+    "button": {
+      "primary": "bg-[#00FFA3] text-black font-semibold rounded-2xl py-4 px-6 active:scale-95 transition-transform",
+      "secondary": "bg-[#1F2937] text-white font-semibold rounded-2xl py-4 px-6 active:scale-95 transition-transform hover:bg-[#374151]",
+      "glass": "bg-white/10 backdrop-blur-md text-white font-semibold rounded-2xl py-4 px-6 border border-white/10"
+    },
+    "bottom_nav": {
+      "container": "absolute bottom-0 left-0 right-0 h-20 bg-[#080A0F]/90 backdrop-blur-xl border-t border-white/10 flex justify-between items-center px-6 pb-safe z-50",
+      "item": "flex flex-col items-center justify-center gap-1 text-gray-500",
+      "item_active": "text-[#00FFA3]"
+    },
+    "input": {
+      "base": "w-full bg-[#111827] border border-white/10 rounded-2xl px-5 py-4 text-white placeholder-gray-500 focus:border-[#00FFA3] focus:ring-1 focus:ring-[#00FFA3] transition-all outline-none"
+    }
+  },
+  "motion": {
+    "spring": "transition-all duration-300 cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "hover": "hover:-translate-y-1 hover:shadow-lg",
+    "active": "active:scale-95"
+  },
+  "visual_enhancers": {
+    "glow": "drop-shadow-[0_0_15px_rgba(0,255,163,0.5)]",
+    "gradients": {
+      "text": "bg-clip-text text-transparent bg-gradient-to-r from-[#00FFA3] to-[#00E5FF]",
+      "background": "bg-gradient-to-br from-[#080A0F] via-[#111827] to-[#080A0F]"
+    }
+  },
+  "media": {
+    "images": {
+      "ai_background": {
+        "url": "https://images.unsplash.com/photo-1548362851-ea052637ad64?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBuZW9uJTIwZ3JlZW4lMjBjeWFuJTIwdGV4dHVyZXxlbnwwfHx8fDE3Nzg3NDE2NTh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract neon green/cyan texture for premium card backgrounds (e.g., Safe Limit Card)."
+      },
+      "ai_avatar": {
+        "url": "https://images.unsplash.com/photo-1506808940319-a472563bebee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxhaCUyMGdsb3dpbmclMjBvcmIlMjBzcGhlcmV8ZW58MHx8fHwxNzc4NzQxNjU3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Glowing orb to represent the AI Assistant."
+      },
+      "user_avatar": {
+        "url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHByb2Zlc3Npb25hbCUyMGhlYWRzaG90fGVufDB8fHx8MTc3ODc0MTY1M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "User profile avatar."
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "IMPORTANT: Build the app as a Mobile PWA within a centered constrained container on desktop (max-w-md mx-auto) to mimic the React Native mobile app experience.",
+    "The UI must be entirely in Russian as requested.",
+    "Implement 5 Bottom Navigation tabs: Главная (Home), Операции (Operations), Аналитика (Analytics), AI (AI Assistant), Профиль (Profile). Use Lucide React icons.",
+    "Home Dashboard: Build a Hero section with Total Balance in large font ('text-5xl font-bold'). Include 'Free money', a 'Daily safe limit' card (use the ai_background image with overlay), 'Days until salary' counter, and a Financial Status badge (e.g., Спокойно / Риск).",
+    "Include a 'Smart Tip' card from the AI, an upcoming payments list, and quick action circular buttons.",
+    "AI Screen: Implement a chat-like interface with the AI Assistant, using the ai_avatar image. Include quick action chips like 'Analyze my spendings', 'How much can I spend today?'.",
+    "Analytics Screen: Use recharts to build a smooth Donut chart for categories and a Line chart for balance history. Add a Financial Health Score gauge (0-100).",
+    "Loans & Subscriptions: Render horizontal progress bars for loans, and a neat list for subscriptions with monthly costs.",
+    "Add Transaction Modal: Use a smart text input (e.g., 'Coffee 500 rub').",
+    "Ensure large numbers use a monospaced or highly legible sans-serif with tight tracking.",
+    "Use soft drop-shadows with the neon accent colors for active states and critical UI elements.",
+    "Ensure all interactive elements have data-testid attributes (e.g., data-testid='bottom-nav-home')."
+  ]
+}
